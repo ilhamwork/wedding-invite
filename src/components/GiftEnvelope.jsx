@@ -9,12 +9,14 @@ import Section, { Reveal } from './ui/Section'
 // Bank logo registry
 const BANK_LOGOS = {
   bca: <img src="/assets/bca.webp" alt="BCA" className="h-6 w-auto object-contain" />,
+  bri: <img src="/assets/bri.webp" alt="BRI" className="h-6 w-auto object-contain" />,
 }
 
 function getBankLogo(gift) {
   if (gift.logoKey) return BANK_LOGOS[gift.logoKey.toLowerCase()] ?? null
   const name = gift.bankName?.toLowerCase() ?? ''
   if (name.includes('bca')) return BANK_LOGOS.bca
+  if (name.includes('bri')) return BANK_LOGOS.bri
   return null
 }
 

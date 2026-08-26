@@ -102,8 +102,8 @@ export const content = {
     },
     {
       type: 'bank',
-      bankName: 'BCA',
-      accountNumber: '5405 1730 66',
+      bankName: 'BRI',
+      accountNumber: '1195 0101 9987 506',
       accountHolder: 'Mohamad Ilham Firdaus',
     },
   ],
